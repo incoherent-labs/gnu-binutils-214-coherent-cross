@@ -3,7 +3,7 @@ Set of patches for GNU Binutils 2.14 (20030612) enabling target support for Mark
 
 Due to the 14-character filename limit of CoherentFS, this package cannot be built under Coherent 4.2.14 or earlier.  It also triggers a slew of compile errors under recent versions of FreeBSD (even without the patches).  It compiles fine under FreeBSD 4.11 and the resulting executable files are compatible with FreeBSD 13.5 and 14.4 (i386) with the port `misc/compat4x` installed and `options COMPAT_FREEBSD4` enabled in the kernel (true with GENERIC).
 
-Apply against contents of [binutils-2.14a.tar.bz2](https://ftp.gnu.org/gnu/binutils/binutils-2.14.tar.bz2) (SHA1 ccee4124a19508e68f5447bf3e0c43203f0c060e).
+Apply against contents of [binutils-2.14a.tar.bz2](https://ftp.gnu.org/gnu/binutils/binutils-2.14a.tar.bz2) (MD5 46370a018872cd247120651fd36734d1).
 
 To patch, build, and install (change $PREFIX to your desired destination):
 ```
@@ -43,8 +43,6 @@ ld/emulparams/i386coh.sh
 ld/scripttempl/i386coff.sc
 ```
 
-Required dependencies for building under FreeBSD 4.11:
-```
-gmake-3.80_2
-perl-5.8.5
-```
+Required dependencies for building under FreeBSD 4.11:  
+[gmake-3.80_2](http://ftp-archive.freebsd.org/pub/FreeBSD-Archive/old-releases/i386/4.11-RELEASE/packages/All/gmake-3.80_2.tgz)  
+[perl-5.8.5](http://ftp-archive.freebsd.org/pub/FreeBSD-Archive/old-releases/i386/4.11-RELEASE/packages/All/perl-5.8.5.tgz)  
